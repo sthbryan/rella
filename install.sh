@@ -2,9 +2,9 @@
 set -euo pipefail
 
 # Install the latest rella binary from GitHub releases.
-# Usage: curl -fsSL https://raw.githubusercontent.com/Zovaris/rella/main/install.sh | sh
+# Usage: curl -fsSL https://raw.githubusercontent.com/sthbryan/rella/main/install.sh | sh
 
-REPO="Zovaris/rella"
+REPO="sthbryan/rella"
 BINARY="rella"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 VERSION="${RELLA_VERSION:-latest}"
