@@ -15,7 +15,7 @@ import (
 	"time"
 )
 
-const repo = "Zovaris/rella"
+const repo = "sthbryan/rella"
 
 type asset struct {
 	Name string `json:"name"`

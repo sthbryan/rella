@@ -6,8 +6,8 @@
 
 A small Go tool that cleans Go, Rust, Node, Homebrew and pnpm caches on a schedule you choose. Pick a preset, pick a time, and check the last run whenever you want.
 
-[![CI](https://github.com/Zovaris/rella/actions/workflows/ci.yml/badge.svg)](https://github.com/Zovaris/rella/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Zovaris/rella?style=flat-square)](https://github.com/Zovaris/rella/releases/latest)
+[![CI](https://github.com/sthbryan/rella/actions/workflows/ci.yml/badge.svg)](https://github.com/sthbryan/rella/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/sthbryan/rella?style=flat-square)](https://github.com/sthbryan/rella/releases/latest)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 [Install](#install) · [Quick start](#quick-start) · [Scheduling](#scheduling) · [Presets](#presets) · [Commands](#commands) · [Status, jobs and doctor](#status-jobs-and-doctor) · [Jobs and pausing](#jobs-and-pausing) · [For agents](#for-agents) · [Configuration](#configuration) · [Development](#development)
@@ -37,8 +37,8 @@ rella keeps the safe rules in one place: only idle projects, only restorable `no
 | | |
 |---|---|
 | **Homebrew** (macOS, Linux) | `brew install sthbryan/tap/rella` |
-| **Install script** (macOS, Linux) | `curl -fsSL https://raw.githubusercontent.com/Zovaris/rella/main/install.sh \| sh` |
-| **Released binary** | `rella-{macos,linux,windows}-{x64,arm64}` from the [latest release](https://github.com/Zovaris/rella/releases/latest) |
+| **Install script** (macOS, Linux) | `curl -fsSL https://raw.githubusercontent.com/sthbryan/rella/main/install.sh \| sh` |
+| **Released binary** | `rella-{macos,linux,windows}-{x64,arm64}` from the [latest release](https://github.com/sthbryan/rella/releases/latest) |
 | **From source** | `go build -o ~/.local/bin/rella ./cmd/rella`, with Go 1.26+ |
 
 The script downloads the binary for your OS and architecture, verifies it against `SHA256SUMS`, clears the macOS quarantine flag and installs it to `~/.local/bin`. Set `INSTALL_DIR` to change the destination or `RELLA_VERSION=v0.1.0` to pin a version. Homebrew installs are upgraded with `brew upgrade sthbryan/tap/rella`; `rella update` deliberately leaves them alone so Homebrew's file list stays in sync.
